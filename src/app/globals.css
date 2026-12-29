@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #faf7f2;
+  --bg-surface: #ffffff;
+  --text-charcoal: #1c1917;
+  --text-muted: #57534e;
+  --accent-chili: #b91c1c;
+  --accent-chili-dark: #991b1b;
+  --accent-amber: #d97706;
+  --border-warm: #e7e0d8;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

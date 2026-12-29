@@ -1,0 +1,141 @@
+import {
+  DetailPesanan,
+  Pelanggan,
+  Pesanan,
+  RiwayatStok,
+} from "@/types";
+
+export const SEED_PELANGGAN: Pelanggan[] = [
+  {
+    pelanggan_id: 1,
+    nama_tampilan: "Rina Wulandari",
+    kontak_opsional: null,
+    created_at: "2026-12-10T10:15:00+07:00",
+  },
+  {
+    pelanggan_id: 2,
+    nama_tampilan: "Fajar Pratama",
+    kontak_opsional: null,
+    created_at: "2026-12-12T14:30:00+07:00",
+  },
+  {
+    pelanggan_id: 3,
+    nama_tampilan: "Nadia Kusuma",
+    kontak_opsional: null,
+    created_at: "2026-12-14T19:05:00+07:00",
+  },
+];
+
+export const SEED_PESANAN: Pesanan[] = [
+  {
+    pesanan_id: 1,
+    marketplace_id: 1,
+    pelanggan_id: 1,
+    nomor_pesanan_marketplace: "SHP-261210-88412",
+    tanggal_pesanan: "2026-12-10T10:20:00+07:00",
+    status_pesanan: "SELESAI",
+    total_produk: 56000,
+    biaya_pengiriman: 12000,
+    diskon: 5000,
+    total_bayar: 63000,
+    catatan: "Packing bubble wrap tambahan ya kak.",
+  },
+  {
+    pesanan_id: 2,
+    marketplace_id: 2,
+    pelanggan_id: 2,
+    nomor_pesanan_marketplace: "TKP-261212-44109",
+    tanggal_pesanan: "2026-12-12T14:40:00+07:00",
+    status_pesanan: "DIKIRIM",
+    total_produk: 78000,
+    biaya_pengiriman: 14000,
+    diskon: 0,
+    total_bayar: 92000,
+    catatan: "",
+  },
+  {
+    pesanan_id: 3,
+    marketplace_id: 1,
+    pelanggan_id: 3,
+    nomor_pesanan_marketplace: "SHP-261215-99201",
+    tanggal_pesanan: "2026-12-15T19:10:00+07:00",
+    status_pesanan: "BARU",
+    total_produk: 46000,
+    biaya_pengiriman: 10000,
+    diskon: 0,
+    total_bayar: 56000,
+    catatan: "Kirim besok pagi bila memungkinkan.",
+  },
+];
+
+export const SEED_DETAIL_PESANAN: DetailPesanan[] = [
+  {
+    detail_id: 1,
+    pesanan_id: 1,
+    varian_id: 2,
+    nama_produk_snapshot: "Seblak Instan Original Bandung — Pedas",
+    harga_satuan: 18000,
+    jumlah: 2,
+    subtotal: 36000,
+  },
+  {
+    detail_id: 2,
+    pesanan_id: 1,
+    varian_id: 4,
+    nama_produk_snapshot: "Seblak Tulang Rangu Spesial — Pedas",
+    harga_satuan: 20000,
+    jumlah: 1,
+    subtotal: 20000,
+  },
+  {
+    detail_id: 3,
+    pesanan_id: 2,
+    varian_id: 6,
+    nama_produk_snapshot: "Seblak Seafood Komplit — Pedas",
+    harga_satuan: 26000,
+    jumlah: 3,
+    subtotal: 78000,
+  },
+  {
+    detail_id: 4,
+    pesanan_id: 3,
+    varian_id: 8,
+    nama_produk_snapshot: "Seblak Ceker & Baso Aci — Extra Pedas",
+    harga_satuan: 23000,
+    jumlah: 2,
+    subtotal: 46000,
+  },
+];
+
+export const SEED_RIWAYAT_STOK: RiwayatStok[] = [
+  {
+    stok_id: 1,
+    varian_id: 1,
+    admin_id: 1,
+    waktu: "2026-12-08T09:00:00+07:00",
+    jenis_perubahan: "MASUK",
+    jumlah_perubahan: 40,
+    stok_setelah: 40,
+    alasan: "Produksi batch awal Desember 2026",
+  },
+  {
+    stok_id: 2,
+    varian_id: 2,
+    admin_id: 1,
+    waktu: "2026-12-10T11:00:00+07:00",
+    jenis_perubahan: "KELUAR",
+    jumlah_perubahan: 2,
+    stok_setelah: 33,
+    alasan: "Pesanan SHP-261210-88412",
+  },
+  {
+    stok_id: 3,
+    varian_id: 6,
+    admin_id: 1,
+    waktu: "2026-12-12T15:00:00+07:00",
+    jenis_perubahan: "KELUAR",
+    jumlah_perubahan: 3,
+    stok_setelah: 19,
+    alasan: "Pesanan TKP-261212-44109",
+  },
+];
